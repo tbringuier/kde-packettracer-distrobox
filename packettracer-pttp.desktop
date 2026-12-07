@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Cisco Packet Tracer (PTSA)
+Exec=/usr/local/bin/packettracer --uri %u
+Icon=packettracer
+Terminal=false
+NoDisplay=true
+StartupWMClass=PacketTracer
+MimeType=x-scheme-handler/pttp;

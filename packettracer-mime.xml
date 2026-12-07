@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+  <mime-type type="application/x-pkt">
+    <comment>Réseau Packet Tracer</comment>
+    <glob pattern="*.pkt"/>
+  </mime-type>
+  <mime-type type="application/x-pka">
+    <comment>Activité Packet Tracer</comment>
+    <glob pattern="*.pka"/>
+  </mime-type>
+  <mime-type type="application/x-pkz">
+    <comment>Réseau Packet Tracer compressé</comment>
+    <glob pattern="*.pkz"/>
+  </mime-type>
+  <mime-type type="application/x-pks">
+    <comment>Séquence d'activités Packet Tracer</comment>
+    <glob pattern="*.pks"/>
+  </mime-type>
+  <mime-type type="application/x-pksz">
+    <comment>Séquence d'activités Packet Tracer compressée</comment>
+    <glob pattern="*.pksz"/>
+  </mime-type>
+</mime-info>
